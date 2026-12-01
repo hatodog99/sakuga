@@ -58,6 +58,7 @@
     <ClCompile Include="includes\imgui\backend\imgui_impl_opengl3.cpp">
       <Filter>includes\imgui\backend</Filter>
     </ClCompile>
+    <ClCompile Include="includes\sakuga\renderer.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="includes\sakuga\input.h">
@@ -1246,6 +1247,8 @@
       <Filter>includes\imgui\backend</Filter>
     </ClInclude>
     <ClInclude Include="includes\sakuga\uniform_buffer.h" />
+    <ClInclude Include="includes\sakuga\gpu_timer.h" />
+    <ClInclude Include="includes\sakuga\renderer.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="demo">
@@ -1348,6 +1351,8 @@
     <Image Include="resources\textures\hearts.jpg">
       <Filter>resources\textures</Filter>
     </Image>
+    <Image Include="..\..\..\Downloads\05b4fbc3f169175e6deb97b3977175b6.jpg" />
+    <Image Include="resources\textures\white.jpg" />
   </ItemGroup>
   <ItemGroup>
     <None Include="includes\glm\detail\func_common.inl">
@@ -1830,6 +1835,9 @@
     <None Include="resources\shaders\bloom_composite.fs.glsl" />
     <None Include="resources\shaders\bloom_downsample.fs.glsl" />
     <None Include="resources\shaders\bloom_upsample.fs.glsl" />
+    <None Include="resources\objects\jane_doe.glb" />
+    <None Include="resources\objects\sphere.glb" />
+    <None Include="resources\objects\yidhari_alice.glb" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="includes\glm\CMakeLists.txt">

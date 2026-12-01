@@ -445,9 +445,11 @@
     <ClCompile Include="includes\stb\stb_image.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <Image Include="..\..\..\Downloads\05b4fbc3f169175e6deb97b3977175b6.jpg" />
     <Image Include="resources\textures\dirt.png" />
     <Image Include="resources\textures\hearts.jpg" />
     <Image Include="resources\textures\nijika.jpg" />
+    <Image Include="resources\textures\white.jpg" />
   </ItemGroup>
   <ItemGroup>
     <None Include="includes\assimp\.editorconfig" />
@@ -603,6 +605,9 @@
     <None Include="includes\glm\gtx\vector_angle.inl" />
     <None Include="includes\glm\gtx\vector_query.inl" />
     <None Include="includes\glm\gtx\wrap.inl" />
+    <None Include="resources\objects\jane_doe.glb" />
+    <None Include="resources\objects\sphere.glb" />
+    <None Include="resources\objects\yidhari_alice.glb" />
     <None Include="resources\shaders\bloom_composite.fs.glsl" />
     <None Include="resources\shaders\bloom_downsample.fs.glsl" />
     <None Include="resources\shaders\bloom_final.fs.glsl" />
