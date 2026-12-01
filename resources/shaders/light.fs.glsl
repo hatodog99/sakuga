@@ -77,7 +77,7 @@ Material material;
 ColorRamp ramp;
 
 // pixels with alpha below this are discarded (fixes black borders on hair)
-const float ALPHA_CUTOFF = 0.5;
+const float ALPHA_CUTOFF = 0.1;
 
 // cast shadows darken to this fraction of the ramp's shadow color, so they stay
 // visible even on surfaces already in the lowest toon band (e.g. the floor)
