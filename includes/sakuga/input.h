@@ -12,13 +12,13 @@
 class Input {
 public:
     // toggles that main.cpp reads
-    bool lighting = true;           // L
+    bool lighting = false;           // L
     bool lightMovement = false;     // M
-    bool cellShading = true;        // C
-    bool rimLighting = true;        // R
-    bool bloom = true;
-    bool outline = true;            // O
-    bool shadowMapping = true;
+    bool cellShading = false;        // C
+    bool rimLighting = false;        // R
+    bool bloom = false;
+    bool outline = false;            // O
+    bool shadowMapping = false;
     bool toggleBackground = true;   // B
     bool mouseLook = true;          // TAB
     float mixValue = 0.3f;
