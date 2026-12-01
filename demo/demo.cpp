@@ -162,7 +162,7 @@ int main()
 		sakuga::Scene scene;
 		scene.floor.y = floorY;
 		scene.floor.halfWidth = floorHW;
-		scene.floor.texture = renderer.loadTexture("resources/textures/concrete/Concrete047A_1K-JPG_Color.jpg");
+		scene.floor.texture = renderer.loadTexture("resources/textures/white.jpg");
 
 		// everything the gui edits that the renderer reads
 		sakuga::RenderSettings settings;
@@ -220,7 +220,7 @@ int main()
 				modelName.clear();
 			};
 
-		importModel("resources/objects/2B/2B-1.glb");
+		importModel("resources/objects/yidhari_alice.glb");
 		// importModel("resources/objects/ijichi-nijika/1.fbx");
 		importStatus.clear();
 
