@@ -56,7 +56,7 @@ void drop_callback(GLFWwindow* window, int count, const char** paths)
 
 // ---- models in the scene -------------------------------------------------------
 const float floorY = -0.8f;
-const float floorHW = 2.0f;		// 4x4 floor
+const float floorHW = 1.0f;		// 2x2 floor
 
 struct CharTransform {
 	glm::vec3 position = glm::vec3(0.0f, floorY, 0.0f);
